@@ -1,0 +1,5 @@
+-keep class np.org.bidesh.** { *; }
+-keepclassmembers class np.org.bidesh.** { *; }
+-keep class androidx.biometric.** { *; }
+-keep class android.database.sqlite.** { *; }
+-dontwarn kotlin.reflect.**

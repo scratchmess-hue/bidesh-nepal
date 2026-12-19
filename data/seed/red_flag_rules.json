@@ -1,0 +1,142 @@
+[
+  {
+    "rule_id": "MRZ_CHECK_DIGIT_FAIL",
+    "module": "mrz",
+    "severity": "CRITICAL_RED_FLAG",
+    "title_np": "मेसिन रिडेबल कोड (MRZ) को गणितीय जाँच फेल भयो",
+    "explanation_np": "राहदानी वा भिसाको तल रहेको २-लाइनको MRZ कोडमा ICAO Doc 9303 Modulo-10 चेक-डिजिट मिलेन। कागजात फोटोशप वा अन्य सफ्टवेयरबाट सम्पादन वा नक्कली बनाइएको हुन सक्छ।",
+    "legal_basis_np": "ICAO Doc 9303 अन्तर्राष्ट्रिय नागरिक उड्डयन मापदण्ड",
+    "provenance": {
+      "source_authority": "Department of Passports / ICAO Doc 9303 Standard",
+      "source_url": "https://nepalpassport.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "QR_SPOOF_DOMAIN",
+    "module": "qr_url",
+    "severity": "CRITICAL_RED_FLAG",
+    "title_np": "QR कोड वा लिंक आधिकारिक सरकारी डोमेनमा छैन",
+    "explanation_np": "कागजातमा रहेको QR कोड वा वेबसाइट लिंक प्रमाणित सरकारी डोमेन (.gov, .gov.np, .gov.ae, .gov.sa, .gov.qa, .imi.gov.my आदि) सँग मेल खाँदैन। नक्कली पोर्टल बनाएर ठगी गर्ने प्रयास हुन सक्छ।",
+    "legal_basis_np": "वैदेशिक रोजगार ऐन, २०६४ तथा साइबर अपराध नियन्त्रण",
+    "provenance": {
+      "source_authority": "Nepal Police Cyber Bureau",
+      "source_url": "https://cyberbureau.nepalpolice.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "QR_PLAIN_TEXT_OR_SHORTENER",
+    "module": "qr_url",
+    "severity": "HIGH_RISK",
+    "title_np": "QR कोडमा सरकारी पोर्टलको सट्टा साधारण टेक्स्ट वा सर्ट-लिंक भेटियो",
+    "explanation_np": "आधिकारिक ई-भिसाको QR कोडले सिधै HTTPS सरकारी प्रमाणीकरण पोर्टल खोल्नुपर्छ। bit.ly जस्तो सर्टनर वा साधारण टेक्स्ट मात्र हुनु शंकास्पद हो।",
+    "legal_basis_np": "विद्युतीय कारोबार र कागजात प्रमाणीकरण सुरक्षा मापदण्ड",
+    "provenance": {
+      "source_authority": "Department of Consular Services, Nepal",
+      "source_url": "https://nepalconsular.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "PDF_CONSUMER_EDITOR",
+    "module": "pdf_metadata",
+    "severity": "HIGH_RISK",
+    "title_np": "आधिकारिक PDF कागजात डिजाइन वा एडिटिङ सफ्टवेयरबाट बनाइएको देखियो",
+    "explanation_np": "यस PDF को भित्री मेटाडाटा (/Creator वा /Producer) मा Canva, Photoshop, CorelDRAW, Word, WPS वा iLovePDF जस्ता सफ्टवेयर भेटियो। सरकारी पोर्टलबाट सिधै डाउनलोड भएको ई-भिसामा यस्तो हुँदैन।",
+    "legal_basis_np": "नेपाल प्रहरी साइबर ब्यूरो कागजात ठगी सचेतना",
+    "provenance": {
+      "source_authority": "Nepal Police Cyber Bureau",
+      "source_url": "https://cyberbureau.nepalpolice.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "FREE_WEBMAIL_OFFICIAL_CLAIM",
+    "module": "contact_payment",
+    "severity": "HIGH_RISK",
+    "title_np": "सरकारी वा बहुराष्ट्रिय कम्पनीको नाममा नि:शुल्क इमेल (Gmail/Yahoo/Hotmail)",
+    "explanation_np": "दूतावास, मन्त्रालय वा प्रतिष्ठित विदेशी रोजगारदाताले @gmail.com वा @yahoo.com बाट आधिकारिक अफर वा भिसा पठाउँदैनन्।",
+    "legal_basis_np": "वैदेशिक रोजगार विभाग (DoFE) ठगी सचेतना",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment (DoFE)",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "PERSONAL_PAYMENT_DEMAND",
+    "module": "contact_payment",
+    "severity": "CRITICAL_RED_FLAG",
+    "title_np": "व्यक्तिगत खाता, वालेट वा रेमिटबाट पैसा पठाउन भनिएको",
+    "explanation_np": "भिसा वा रोजगारी प्रक्रियाको शुल्क व्यक्तिगत बैंक खाता, व्यक्तिगत eSewa/Khalti वा Western Union/IME बाट पठाउन भन्नु उच्च ठगी संकेत हो।",
+    "legal_basis_np": "वैदेशिक रोजगार ऐन, २०६४",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment (DoFE)",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "VISIT_VISA_WORK_TRAP",
+    "module": "nepal_fea_2064",
+    "severity": "CRITICAL_RED_FLAG",
+    "title_np": "भिजिट भिसामा काम गर्न पठाउने गैरकानूनी प्रस्ताव",
+    "explanation_np": "भिजिट वा टुरिस्ट भिसामा विदेश गएर वर्क भिसामा रूपान्तरण गर्ने भन्नु नेपालको वैदेशिक रोजगार ऐन २०६४ विपरीत हो। यसबाट वैदेशिक रोजगार बोर्डको उद्धार र बीमा सुरक्षा गुम्छ।",
+    "legal_basis_np": "वैदेशिक रोजगार ऐन, २०६४ (श्रम स्वीकृति र दण्ड व्यवस्था)",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment (DoFE)",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "MISSING_DOFE_LOT_NUMBER",
+    "module": "nepal_fea_2064",
+    "severity": "CAUTION",
+    "title_np": "वैदेशिक रोजगारी मागपत्रमा DoFE लट नम्बर (LT No.) भेटिएन",
+    "explanation_np": "नेपालको म्यानपावर मार्फतको रोजगारी विज्ञापन वा मागपत्रमा वैदेशिक रोजगार विभागको लट नम्बर (LT No.) हुनुपर्छ। ३४००१ मा LT <नम्बर> SMS पठाएर अनिवार्य जाँच गर्नुहोस्।",
+    "legal_basis_np": "वैदेशिक रोजगार ऐन, २०६४ (पूर्व-स्वीकृति नियम)",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment (DoFE)",
+      "source_url": "https://foreignjob.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "UNDERAGE_EMPLOYMENT_DOC",
+    "module": "nepal_fea_2064",
+    "severity": "CRITICAL_RED_FLAG",
+    "title_np": "वैदेशिक रोजगारीका लागि १८ वर्ष नपुगेको उमेर देखियो",
+    "explanation_np": "वैदेशिक रोजगार ऐन, २०६४ दफा ७ अनुसार १८ वर्ष उमेर पूरा नभएका व्यक्तिलाई वैदेशिक रोजगारीमा पठाउन कानुनी रूपमा निषेध छ।",
+    "legal_basis_np": "वैदेशिक रोजगार ऐन, २०६४ दफा ७",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment (DoFE)",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "rule_id": "DATE_CONSISTENCY_ERROR",
+    "module": "consistency",
+    "severity": "HIGH_RISK",
+    "title_np": "कागजातको मिति वा अवधिमा अस्वाभाविक त्रुटि भेटियो",
+    "explanation_np": "म्याद सकिने मिति जारी मितिभन्दा अगाडि रहेको, असम्भव पात्रो मिति वा भविष्यको जारी मिति देखियो।",
+    "legal_basis_np": "सामान्य कागजात प्रमाणीकरण नियम",
+    "provenance": {
+      "source_authority": "Department of Consular Services, Nepal",
+      "source_url": "https://nepalconsular.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  }
+]

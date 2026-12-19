@@ -1,0 +1,22 @@
+name: BIDESH CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  content-pack-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pack builder deps
+        run: pip install pydantic cryptography pytest
+      - name: Run Content Pack Builder pytest
+        run: PYTHONPATH=tools/content-pack-builder pytest -v tools/content-pack-builder/tests/test_pack_builder.py
+      - name: Build & sign offline SQLite content pack
+        run: PYTHONPATH=tools/content-pack-builder python -m bidesh_pack.builder

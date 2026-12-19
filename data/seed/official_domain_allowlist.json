@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "last_verified_at": "2026-12-20",
+  "domains": [
+    { "domain": "feims.dofe.gov.np", "country_iso2": "NP", "authority_name": "Department of Foreign Employment (DoFE)", "category": "nepal_gov" },
+    { "domain": "foreignjob.dofe.gov.np", "country_iso2": "NP", "authority_name": "Department of Foreign Employment (DoFE)", "category": "nepal_gov" },
+    { "domain": "dofe.gov.np", "country_iso2": "NP", "authority_name": "Department of Foreign Employment (DoFE)", "category": "nepal_gov" },
+    { "domain": "www.feb.gov.np", "country_iso2": "NP", "authority_name": "Foreign Employment Board (FEB)", "category": "nepal_gov" },
+    { "domain": "feb.gov.np", "country_iso2": "NP", "authority_name": "Foreign Employment Board (FEB)", "category": "nepal_gov" },
+    { "domain": "ssf.gov.np", "country_iso2": "NP", "authority_name": "Social Security Fund (SSF)", "category": "nepal_gov" },
+    { "domain": "sosys.ssf.gov.np", "country_iso2": "NP", "authority_name": "Social Security Fund (SSF)", "category": "nepal_gov" },
+    { "domain": "epsnepal.gov.np", "country_iso2": "NP", "authority_name": "EPS Korea Section, Nepal", "category": "nepal_gov" },
+    { "domain": "noc.moest.gov.np", "country_iso2": "NP", "authority_name": "Ministry of Education, Science & Technology (MoEST)", "category": "nepal_gov" },
+    { "domain": "nepalpassport.gov.np", "country_iso2": "NP", "authority_name": "Department of Passports, Nepal", "category": "nepal_gov" },
+    { "domain": "nepalconsular.gov.np", "country_iso2": "NP", "authority_name": "Department of Consular Services, Nepal", "category": "nepal_gov" },
+    { "domain": "mofa.gov.np", "country_iso2": "NP", "authority_name": "Ministry of Foreign Affairs (MoFA), Nepal", "category": "nepal_gov" },
+    { "domain": "immigration.gov.np", "country_iso2": "NP", "authority_name": "Department of Immigration, Nepal", "category": "nepal_gov" },
+    { "domain": "cyberbureau.nepalpolice.gov.np", "country_iso2": "NP", "authority_name": "Nepal Police Cyber Bureau", "category": "nepal_gov" },
+    { "domain": "nrb.org.np", "country_iso2": "NP", "authority_name": "Nepal Rastra Bank (NRB)", "category": "nepal_gov" },
+
+    { "domain": "smartservices.icp.gov.ae", "country_iso2": "AE", "authority_name": "UAE Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)", "category": "foreign_gov" },
+    { "domain": "gdrfad.gov.ae", "country_iso2": "AE", "authority_name": "General Directorate of Residency and Foreigners Affairs (Dubai)", "category": "foreign_gov" },
+    { "domain": "inquiry.mohre.gov.ae", "country_iso2": "AE", "authority_name": "UAE Ministry of Human Resources & Emiratisation (MOHRE)", "category": "foreign_gov" },
+
+    { "domain": "portal.moi.gov.qa", "country_iso2": "QA", "authority_name": "Ministry of Interior, Qatar", "category": "foreign_gov" },
+    { "domain": "www.qatarvisacenter.com", "country_iso2": "QA", "authority_name": "Qatar Visa Center (Official MOI)", "category": "foreign_gov" },
+
+    { "domain": "visa.mofa.gov.sa", "country_iso2": "SA", "authority_name": "Ministry of Foreign Affairs, Saudi Arabia", "category": "foreign_gov" },
+    { "domain": "ksavisa.sa", "country_iso2": "SA", "authority_name": "Saudi Unified National Visa Platform", "category": "foreign_gov" },
+
+    { "domain": "evisa.rop.gov.om", "country_iso2": "OM", "authority_name": "Royal Oman Police eVisa", "category": "foreign_gov" },
+    { "domain": "lmra.gov.bh", "country_iso2": "BH", "authority_name": "Labour Market Regulatory Authority, Bahrain", "category": "foreign_gov" },
+
+    { "domain": "www.imi.gov.my", "country_iso2": "MY", "authority_name": "Immigration Department of Malaysia", "category": "foreign_gov" },
+    { "domain": "malaysiavisa.imi.gov.my", "country_iso2": "MY", "authority_name": "Malaysia Official eVisa Portal", "category": "foreign_gov" },
+    { "domain": "imigresen-online.imi.gov.my", "country_iso2": "MY", "authority_name": "Malaysia Digital Arrival Card (MDAC)", "category": "foreign_gov" },
+
+    { "domain": "immi.homeaffairs.gov.au", "country_iso2": "AU", "authority_name": "Department of Home Affairs, Australia", "category": "foreign_gov" },
+    { "domain": "www.gov.uk", "country_iso2": "GB", "authority_name": "UK Visas and Immigration (GOV.UK)", "category": "foreign_gov" },
+    { "domain": "www.canada.ca", "country_iso2": "CA", "authority_name": "Immigration, Refugees and Citizenship Canada (IRCC)", "category": "foreign_gov" },
+    { "domain": "travel.state.gov", "country_iso2": "US", "authority_name": "U.S. Department of State", "category": "foreign_gov" },
+    { "domain": "ceac.state.gov", "country_iso2": "US", "authority_name": "U.S. Consular Electronic Application Center", "category": "foreign_gov" },
+    { "domain": "www.moj.go.jp", "country_iso2": "JP", "authority_name": "Immigration Services Agency of Japan", "category": "foreign_gov" },
+    { "domain": "www.mofa.go.jp", "country_iso2": "JP", "authority_name": "Ministry of Foreign Affairs of Japan", "category": "foreign_gov" },
+    { "domain": "www.visa.go.kr", "country_iso2": "KR", "authority_name": "Korea Visa Portal (Ministry of Justice)", "category": "foreign_gov" },
+    { "domain": "home-affairs.ec.europa.eu", "country_iso2": "EU", "authority_name": "European Commission Migration and Home Affairs", "category": "foreign_gov" }
+  ]
+}

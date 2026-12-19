@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Android / Build
+.local_build/
+*.aab
+*.apks
+*.idsig
+*.dex
+*.class
+*.keystore
+!android-debug.keystore
+local.properties
+
+# Secrets & Keys (never commit private signing keys)
+tools/content-pack-builder/keys/ed25519_private.pem
+*.pem
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

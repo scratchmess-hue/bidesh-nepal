@@ -1,0 +1,357 @@
+[
+  {
+    "pathway_id": "AE_work",
+    "country_iso2": "AE",
+    "visa_category": "work",
+    "title_np": "युएई वैदेशिक रोजगारी भिसा (Work / Employment Visa)",
+    "title_en": "UAE Employment / Work Visa (MOHRE + ICP/GDRFA)",
+    "official_portal_url": "https://inquiry.mohre.gov.ae/",
+    "status_check_url": "https://smartservices.icp.gov.ae/",
+    "nepal_steps_np": [
+      "नेपाली ई-राहदानी (कम्तीमा ६ महिना म्याद भएको) तयार गर्नुहोस्।",
+      "म्यानपावरबाट प्राप्त लट नम्बर (LT No.) ३४००१ मा SMS वा foreignjob.dofe.gov.np मा रुजु गर्नुहोस्।",
+      "वैदेशिक रोजगार विभागको FEIMS पोर्टल (feims.dofe.gov.np) बाट श्रम स्वीकृति (Shram Swikriti) प्राप्त गर्नुहोस्।",
+      "अनिवार्य स्वास्थ्य परीक्षण, म्यादी जीवन बीमा, सामाजिक सुरक्षा कोष (SSF) र पूर्व-प्रस्थान अभिमुखीकरण (PDOT) पूरा गर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "रोजगारदाताले UAE MOHRE बाट Job Offer र Work Permit जारी गर्छ (inquiry.mohre.gov.ae मा जाँच गर्नुहोस्)।",
+      "दुबईका लागि GDRFA (gdrfad.gov.ae) वा अन्य इमिरेट्सका लागि ICP (smartservices.icp.gov.ae) बाट Entry Permit जारी हुन्छ।",
+      "युएई पुगेपछि मेडिकल टेस्ट, Emirates ID बायोमेट्रिक र रेसिडेन्सी भिसा पूरा हुन्छ।"
+    ],
+    "documents_np": [
+      "सक्कल ई-राहदानी (कम्तीमा ६ महिना म्याद)",
+      "MOHRE रोजगार सम्झौता पत्र (Offer Letter)",
+      "DoFE श्रम स्वीकृति प्रमाणपत्र",
+      "प्रहरी चारित्रिक प्रमाणपत्र (Police Clearance)",
+      "स्वीकृत मेडिकल रिपोर्ट र बीमा/SSF रसिद"
+    ],
+    "scam_alerts_np": [
+      "भिजिट भिसामा युएई गएर वर्क भिसामा रूपान्तरण गर्ने प्रस्तावबाट सचेत रहनुहोस् — यो वैदेशिक रोजगार ऐन २०६४ विपरीत छ र FEB उद्धार/बीमा सुविधा गुम्छ।",
+      "युएईको भिसा सधैँ smartservices.icp.gov.ae वा gdrfad.gov.ae मा आफैँ रुजु गर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "UAE ICP / MOHRE & DoFE Nepal",
+      "source_url": "https://smartservices.icp.gov.ae/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "QA_work",
+    "country_iso2": "QA",
+    "visa_category": "work",
+    "title_np": "कतार वैदेशिक रोजगारी भिसा (Qatar Work Visa & QVC)",
+    "title_en": "Qatar Work Visa (MOI + Qatar Visa Center)",
+    "official_portal_url": "https://www.qatarvisacenter.com/",
+    "status_check_url": "https://portal.moi.gov.qa/",
+    "nepal_steps_np": [
+      "DoFE मा लट नम्बर (LT No.) ३४००१ SMS वा foreignjob.dofe.gov.np मा जाँच गर्नुहोस्।",
+      "काठमाडौँस्थित कतार भिसा सेन्टर (QVC - qatarvisacenter.com) मा बायोमेट्रिक, मेडिकल र डिजिटल करार हस्ताक्षर पूरा गर्नुहोस्।",
+      "FEIMS मार्फत श्रम स्वीकृति, म्यादी जीवन बीमा, SSF र PDOT पूरा गर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "कतारको आन्तरिक मन्त्रालय (portal.moi.gov.qa) मा भिसा स्थिति र रोजगारदाताको विवरण रुजु गर्नुहोस्।",
+      "आगमनपछि QID (Qatar ID) प्रक्रिया पूरा हुन्छ।"
+    ],
+    "documents_np": [
+      "ई-राहदानी (कम्तीमा ६ महिना म्याद)",
+      "QVC अपोइन्टमेन्ट र करार पत्र",
+      "DoFE श्रम स्वीकृति",
+      "प्रहरी रिपोर्ट र PDOT प्रमाणपत्र"
+    ],
+    "scam_alerts_np": [
+      "कतारको भिसा सधैँ portal.moi.gov.qa मा भिसा नम्बर र राहदानी नम्बर हालेर निःशुल्क जाँच गर्न सकिन्छ।",
+      "व्यक्तिगत बैंक खाता वा रसिद बिना नगद भुक्तानी नगर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "Ministry of Interior, Qatar & QVC",
+      "source_url": "https://portal.moi.gov.qa/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "SA_work",
+    "country_iso2": "SA",
+    "visa_category": "work",
+    "title_np": "साउदी अरब वैदेशिक रोजगारी भिसा (Saudi Work Visa)",
+    "title_en": "Saudi Arabia Employment Visa (MOFA / KSA Visa)",
+    "official_portal_url": "https://ksavisa.sa/",
+    "status_check_url": "https://visa.mofa.gov.sa/",
+    "nepal_steps_np": [
+      "DoFE लट नम्बर ३४००१ SMS बाट रुजु गर्नुहोस्।",
+      "GAMCA / स्वीकृत मेडिकल र प्रहरी चारित्रिक प्रमाणपत्र (कन्सुलर प्रमाणित) पूरा गर्नुहोस्।",
+      "FEIMS श्रम स्वीकृति, बीमा, SSF र PDOT पूरा गर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "visa.mofa.gov.sa वा ksavisa.sa मा भिसा/वाकाला नम्बर जाँच गर्नुहोस्।",
+      "अधिकृत भिसा सेन्टर मार्फत राहदानी स्ट्याम्पिङ / ई-भिसा प्रक्रिया पूरा हुन्छ।"
+    ],
+    "documents_np": [
+      "ई-राहदानी",
+      "MOFA वाकाला / रोजगार करार",
+      "GAMCA मेडिकल र प्रहरी रिपोर्ट",
+      "DoFE श्रम स्वीकृति"
+    ],
+    "scam_alerts_np": [
+      "साउदी भिसा सधैँ visa.mofa.gov.sa मा जाँच गर्नुहोस्। नक्कली पीडीएफ अफरबाट बच्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Saudi Arabia",
+      "source_url": "https://visa.mofa.gov.sa/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "MY_work",
+    "country_iso2": "MY",
+    "visa_category": "work",
+    "title_np": "मलेसिया वैदेशिक रोजगारी भिसा (Calling Visa / eVisa)",
+    "title_en": "Malaysia Employment / Calling Visa (IMI)",
+    "official_portal_url": "https://www.imi.gov.my/",
+    "status_check_url": "https://malaysiavisa.imi.gov.my/evisa/check-evisa",
+    "nepal_steps_np": [
+      "DoFE लट नम्बर ३४००१ SMS बाट रुजु गर्नुहोस्।",
+      "मलेसियाली अध्यागमनबाट Calling Visa स्वीकृति आएपछि बायोमेट्रिक/मेडिकल र भिसा प्रक्रिया पूरा गर्नुहोस्।",
+      "FEIMS श्रम स्वीकृति, बीमा, SSF र PDOT पूरा गर्नुहोस्।",
+      "प्रस्थानअघि ३ दिनभित्र MDAC (imigresen-online.imi.gov.my/mdac/main) भर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "malaysiavisa.imi.gov.my/evisa/check-evisa मा eVisa स्थिति रुजु गर्नुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी",
+      "Calling Visa र eVisa प्रतिलिपि",
+      "DoFE श्रम स्वीकृति",
+      "MDAC दर्ता स्लिप"
+    ],
+    "scam_alerts_np": [
+      "मलेसियाली Calling Visa र eVisa सधैँ imi.gov.my को आधिकारिक डोमेनमा मात्र जाँच गर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "Immigration Department of Malaysia",
+      "source_url": "https://www.imi.gov.my/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "KR_g2g",
+    "country_iso2": "KR",
+    "visa_category": "g2g",
+    "title_np": "दक्षिण कोरिया ईपीएस (EPS G2G रोजगार प्रणाली)",
+    "title_en": "South Korea EPS-TOPIK (G2G Employment)",
+    "official_portal_url": "https://epsnepal.gov.np/",
+    "status_check_url": "https://www.visa.go.kr/",
+    "nepal_steps_np": [
+      "ईपीएस कोरिया शाखा (epsnepal.gov.np) को आधिकारिक सूचना अनुसार EPS-TOPIK कोरियन भाषा परीक्षा र सीप परीक्षण उत्तीर्ण गर्नुहोस्।",
+      "रोस्टरमा नाम समावेश भएपछि रोजगारदाताबाट लेबर कन्ट्र्याक्ट (CCVI) प्राप्त हुन्छ।",
+      "तोकिएको मेडिकल, अभिमुखीकरण तालिम, बीमा र FEIMS श्रम स्वीकृति पूरा गर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "कोरियाली न्याय मन्त्रालयको visa.go.kr पोर्टलमा CCVI/भिसा स्थिति जाँच गर्नुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी",
+      "EPS-TOPIK उत्तीर्ण प्रमाणपत्र",
+      "CCVI / रोजगार सम्झौता",
+      "DoFE श्रम स्वीकृति र मेडिकल रिपोर्ट"
+    ],
+    "scam_alerts_np": [
+      "ईपीएस कोरिया पूर्णतः सरकारी (G2G) प्रणाली हो — कुनै निजी एजेन्ट वा कन्सल्टेन्सीले पैसा लिएर कोरिया पठाउन सक्दैन।"
+    ],
+    "provenance": {
+      "source_authority": "EPS Korea Section, DoFE Nepal & Korea Visa Portal",
+      "source_url": "https://epsnepal.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "AU_student",
+    "country_iso2": "AU",
+    "visa_category": "student",
+    "title_np": "अस्ट्रेलिया विद्यार्थी भिसा (Subclass 500 — Genuine Student)",
+    "title_en": "Australia Student Visa (Subclass 500 / GS)",
+    "official_portal_url": "https://immi.homeaffairs.gov.au/",
+    "status_check_url": "https://immi.homeaffairs.gov.au/",
+    "nepal_steps_np": [
+      "विश्वविद्यालय/कलेजबाट Offer Letter र Confirmation of Enrolment (CoE) प्राप्त गर्नुहोस्।",
+      "शिक्षा मन्त्रालयको noc.moest.gov.np बाट अनलाइन No Objection Certificate (NOC) लिनुहोस्।",
+      "Genuine Student (GS) का प्रत्येक प्रश्न (१५० शब्द सीमा भित्र) आफ्नै वास्तविक तथ्यमा लेख्नुहोस् (यही एपको SOP स्टुडियो प्रयोग गर्नुहोस्)।"
+    ],
+    "foreign_steps_np": [
+      "ImmiAccount (immi.homeaffairs.gov.au) मार्फत अनलाइन भिसा आवेदन दिनुहोस् र बायोमेट्रिक तथा प्यानल मेडिकल पूरा गर्नुहोस्।",
+      "OSHC स्वास्थ्य बीमा अनिवार्य छ।"
+    ],
+    "documents_np": [
+      "ई-राहदानी",
+      "CoE (Confirmation of Enrolment) र OSHC",
+      "MoEST NOC प्रमाणपत्र",
+      "शैक्षिक र अंग्रेजी भाषा (IELTS/PTE) प्रमाणपत्र",
+      "आर्थिक क्षमता र आयस्रोत प्रमाण"
+    ],
+    "scam_alerts_np": [
+      "नक्कली बैंक ब्यालेन्स वा नक्कली शैक्षिक कागजात पेस गरेमा अस्ट्रेलियामा ३-१० वर्षको प्रतिबन्ध (PIC 4020) लाग्न सक्छ।"
+    ],
+    "provenance": {
+      "source_authority": "Department of Home Affairs, Australia",
+      "source_url": "https://immi.homeaffairs.gov.au/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "GB_student",
+    "country_iso2": "GB",
+    "visa_category": "student",
+    "title_np": "बेलायत विद्यार्थी भिसा (UK Student Route — CAS)",
+    "title_en": "UK Student Visa (GOV.UK / CAS)",
+    "official_portal_url": "https://www.gov.uk/browse/visas-immigration",
+    "status_check_url": "https://www.gov.uk/browse/visas-immigration",
+    "nepal_steps_np": [
+      "UK विश्वविद्यालयबाट CAS (Confirmation of Acceptance for Studies) प्राप्त गर्नुहोस्।",
+      "noc.moest.gov.np बाट MoEST NOC लिनुहोस् र स्वीकृत केन्द्रमा TB टेस्ट (क्षयरोग जाँच) गराउनुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "gov.uk पोर्टलमा अनलाइन आवेदन, Immigration Health Surcharge (IHS) र भिसा शुल्क भुक्तानी गरी VFS काठमाडौँमा बायोमेट्रिक दिनुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी र CAS नम्बर",
+      "MoEST NOC र TB टेस्ट प्रमाणपत्र",
+      "२८-दिनको नियम पूरा भएको बैंक ब्यालेन्स प्रमाण"
+    ],
+    "scam_alerts_np": [
+      "नक्कली 'UK Care Worker CoS' बेच्ने एजेन्टहरूबाट सावधान रहनुहोस् — सधैँ gov.uk मा प्रायोजक दर्ता जाँच गर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "UK Visas and Immigration (GOV.UK)",
+      "source_url": "https://www.gov.uk/browse/visas-immigration",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "CA_student",
+    "country_iso2": "CA",
+    "visa_category": "student",
+    "title_np": "क्यानडा अध्ययन अनुमति (Canada Study Permit)",
+    "title_en": "Canada Study Permit (IRCC / PAL)",
+    "official_portal_url": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+    "status_check_url": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+    "nepal_steps_np": [
+      "DLI कलेज/विश्वविद्यालयबाट Letter of Acceptance (LOA) र Provincial Attestation Letter (PAL) प्राप्त गर्नुहोस्।",
+      "noc.moest.gov.np बाट MoEST NOC लिनुहोस् र बलियो SOP (Letter of Explanation) तयार गर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "IRCC पोर्टल (canada.ca) मा अनलाइन आवेदन दिनुहोस् र बायोमेट्रिक पूरा गर्नुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी, LOA र PAL",
+      "MoEST NOC र SOP",
+      "आर्थिक प्रमाण / GIC र आयस्रोत कागजात",
+      "e-Medical र प्रहरी रिपोर्ट"
+    ],
+    "scam_alerts_np": [
+      "क्यानडाको नक्कली LMIA वा रोजगारी अफरको नाममा लाखौँ ठगी हुने गरेको छ — canada.ca बाहेक अन्यत्र विश्वास नगर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "US_student",
+    "country_iso2": "US",
+    "visa_category": "student",
+    "title_np": "अमेरिका विद्यार्थी भिसा (USA F-1 / SEVIS)",
+    "title_en": "USA F-1 Student Visa (DS-160 & I-20)",
+    "official_portal_url": "https://travel.state.gov/",
+    "status_check_url": "https://ceac.state.gov/",
+    "nepal_steps_np": [
+      "अमेरिकी विश्वविद्यालयबाट Form I-20 प्राप्त गर्नुहोस् र SEVIS I-901 शुल्क तिर्नुहोस्।",
+      "noc.moest.gov.np बाट MoEST NOC लिनुहोस् र ceac.state.gov मा DS-160 फारम भर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "काठमाडौँस्थित अमेरिकी दूतावासमा अन्तर्वार्ता (Interview) दिनुहोस्; स्थिति ceac.state.gov मा जाँच गर्नुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी र हस्ताक्षरित Form I-20",
+      "DS-160 कन्फर्मेसन र SEVIS रसिद",
+      "MoEST NOC र आर्थिक प्रायोजन प्रमाण"
+    ],
+    "scam_alerts_np": [
+      "अमेरिकी भिसा अन्तर्वार्तामा कसैले 'सेटिङ' मिलाउन सक्दैन। DS-160 मा सधैँ सत्य विवरण भर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "U.S. Department of State",
+      "source_url": "https://travel.state.gov/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "JP_student",
+    "country_iso2": "JP",
+    "visa_category": "student",
+    "title_np": "जापान विद्यार्थी / SSW भिसा (COE प्रणाली)",
+    "title_en": "Japan Student / Specified Skilled Worker (ISA / MOFA)",
+    "official_portal_url": "https://www.moj.go.jp/isa/",
+    "status_check_url": "https://www.mofa.go.jp/j_info/visit/visa/",
+    "nepal_steps_np": [
+      "जापान अध्यागमन (moj.go.jp/isa/) बाट Certificate of Eligibility (COE) जारी भएपछि मात्र दूतावासमा भिसा आवेदन दिनुहोस्।",
+      "विद्यार्थीले MoEST NOC र SSW कामदारले DoFE श्रम स्वीकृति लिनुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "अधिकृत आवेदन केन्द्र मार्फत काठमाडौँस्थित जापानी दूतावासमा राहदानी र COE पेस गर्नुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी र सक्कल/ई-COE",
+      "MoEST NOC (विद्यार्थी) वा DoFE श्रम स्वीकृति (SSW)",
+      "जापानी भाषा प्रमाणपत्र (JLPT/NAT/JFT)"
+    ],
+    "scam_alerts_np": [
+      "नक्कली COE पीडीएफ देखाएर अग्रिम पैसा माग्ने ठगीबाट बच्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "Immigration Services Agency & MOFA Japan",
+      "source_url": "https://www.moj.go.jp/isa/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "pathway_id": "DE_visit",
+    "country_iso2": "DE",
+    "visa_category": "visit",
+    "title_np": "जर्मनी / शेन्जेन भ्रमण वा कामदार भिसा (EU Portal)",
+    "title_en": "Germany / Schengen Visa (EU Immigration Portal)",
+    "official_portal_url": "https://home-affairs.ec.europa.eu/",
+    "status_check_url": "https://home-affairs.ec.europa.eu/",
+    "nepal_steps_np": [
+      "जर्मनी/शेन्जेन दूतावास वा अधिकृत VFS मार्फत अपोइन्टमेन्ट लिनुहोस्।",
+      "यदि रोजगारीका लागि हो भने DoFE बाट अनिवार्य श्रम स्वीकृति र आधिकारिक करार रुजु गर्नुहोस्।"
+    ],
+    "foreign_steps_np": [
+      "दूतावासमा बायोमेट्रिक र कागजात पेस गर्नुहोस्।"
+    ],
+    "documents_np": [
+      "ई-राहदानी (कम्तीमा ६ महिना म्याद)",
+      "यात्रा बीमा (न्यूनतम €30,000 कभरेज)",
+      "आवास, फ्लाइट र आर्थिक प्रमाण",
+      "आधिकारिक आमन्त्रण वा रोजगार करार"
+    ],
+    "scam_alerts_np": [
+      "युरोप (जर्मनी, माल्टा, रोमानिया, क्रोएसिया, पोर्चुगल) को नक्कली वर्क परमिट र एम्बेसी अपोइन्टमेन्ट बेच्ने ठगी अत्यधिक छ — सरकारी पोर्टलमा मात्र भरोसा गर्नुहोस्।"
+    ],
+    "provenance": {
+      "source_authority": "European Commission Migration & Home Affairs",
+      "source_url": "https://home-affairs.ec.europa.eu/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  }
+]

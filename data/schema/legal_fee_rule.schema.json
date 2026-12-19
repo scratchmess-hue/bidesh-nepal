@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LegalFeeRule",
+  "type": "object",
+  "required": ["fee_id", "country_iso2", "pathway_type", "label_np", "label_en", "currency_code", "amount_minor", "is_estimate", "provenance"],
+  "properties": {
+    "fee_id": { "type": "string" },
+    "country_iso2": { "type": "string" },
+    "pathway_type": { "type": "string" },
+    "label_np": { "type": "string" },
+    "label_en": { "type": "string" },
+    "currency_code": { "type": "string" },
+    "amount_minor": { "type": ["integer", "null"], "minimum": 0 },
+    "is_estimate": { "type": "boolean" },
+    "notes_np": { "type": "string" },
+    "provenance": {
+      "type": "object",
+      "required": ["source_authority", "source_url", "last_verified_at", "verification_status"],
+      "properties": {
+        "source_authority": { "type": "string" },
+        "source_url": { "type": "string", "format": "uri" },
+        "last_verified_at": { "type": "string", "format": "date" },
+        "verification_status": { "type": "string", "enum": ["verified_official", "requires_official_portal_check"] }
+      }
+    }
+  }
+}

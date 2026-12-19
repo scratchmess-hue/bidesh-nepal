@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VisaPathway",
+  "type": "object",
+  "required": [
+    "pathway_id", "country_iso2", "visa_category", "title_np", "title_en",
+    "nepal_steps_np", "foreign_steps_np", "documents_np", "scam_alerts_np", "provenance"
+  ],
+  "properties": {
+    "pathway_id": { "type": "string" },
+    "country_iso2": { "type": "string" },
+    "visa_category": { "type": "string", "enum": ["work", "student", "visit", "dependent", "skilled_pr", "seasonal", "g2g", "transit"] },
+    "title_np": { "type": "string" },
+    "title_en": { "type": "string" },
+    "official_portal_url": { "type": ["string", "null"] },
+    "status_check_url": { "type": ["string", "null"] },
+    "nepal_steps_np": { "type": "array", "items": { "type": "string" } },
+    "foreign_steps_np": { "type": "array", "items": { "type": "string" } },
+    "documents_np": { "type": "array", "items": { "type": "string" } },
+    "scam_alerts_np": { "type": "array", "items": { "type": "string" } },
+    "provenance": {
+      "type": "object",
+      "required": ["source_authority", "source_url", "last_verified_at", "verification_status"],
+      "properties": {
+        "source_authority": { "type": "string" },
+        "source_url": { "type": "string", "format": "uri" },
+        "last_verified_at": { "type": "string", "format": "date" },
+        "verification_status": { "type": "string", "enum": ["verified_official", "requires_official_portal_check"] }
+      }
+    }
+  }
+}

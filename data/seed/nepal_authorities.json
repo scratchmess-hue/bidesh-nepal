@@ -1,0 +1,172 @@
+[
+  {
+    "authority_id": "dofe",
+    "name_np": "वैदेशिक रोजगार विभाग (DoFE)",
+    "name_en": "Department of Foreign Employment (DoFE)",
+    "primary_url": "https://feims.dofe.gov.np/",
+    "secondary_url": "https://foreignjob.dofe.gov.np/Home/PrePermissionDetail",
+    "sms_shortcode": "34001",
+    "sms_format_np": "लट नं. जाँच: LT <Lot_No> | श्रम स्वीकृति जाँच: PP <Passport_No>",
+    "hotline": null,
+    "governing_law_np": "वैदेशिक रोजगार ऐन, २०६४ र नियमावली, २०६४ (न्यूनतम उमेर १८ वर्ष [दफा ७], व्यक्तिगत श्रम स्वीकृति [दफा २१], पूर्व-प्रस्थान अभिमुखीकरण [दफा २७], म्यादी जीवन बीमा [दफा १४], भिजिट भिसामा कामदार पठाउन प्रतिबन्ध)।",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment, Government of Nepal",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "feb",
+    "name_np": "वैदेशिक रोजगार बोर्ड (FEB)",
+    "name_en": "Foreign Employment Board (FEB)",
+    "primary_url": "https://www.feb.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": null,
+    "governing_law_np": "कल्याणकारी कोष, उद्धार, स्वदेश फिर्ती तथा क्षतिपूर्ति सहयोग (श्रम स्वीकृति लिएका कामदारहरूका लागि)।",
+    "provenance": {
+      "source_authority": "Foreign Employment Board, Government of Nepal",
+      "source_url": "https://www.feb.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "ssf",
+    "name_np": "सामाजिक सुरक्षा कोष (SSF वैदेशिक रोजगार योजना)",
+    "name_en": "Social Security Fund (SSF Foreign Employment Scheme)",
+    "primary_url": "https://ssf.gov.np/",
+    "secondary_url": "https://sosys.ssf.gov.np/",
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": "1116 / 01-5970016 / WhatsApp-Viber: 9851351754",
+    "governing_law_np": "सरकारले तोकेको न्यूनतम आधारभूत पारिश्रमिकको न्यूनतम २१.३३% योगदान।",
+    "provenance": {
+      "source_authority": "Social Security Fund, Government of Nepal",
+      "source_url": "https://ssf.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "eps_korea",
+    "name_np": "ईपिएस कोरिया शाखा (EPS Nepal)",
+    "name_en": "EPS Korea Section, Nepal",
+    "primary_url": "https://epsnepal.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": null,
+    "governing_law_np": "दक्षिण कोरियाका लागि सरकारी स्तर (G2G) को आधिकारिक रोजगारी प्रणाली।",
+    "provenance": {
+      "source_authority": "EPS Korea Section, DoFE Nepal",
+      "source_url": "https://epsnepal.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "moest_noc",
+    "name_np": "शिक्षा मन्त्रालय — एनओसी (MoEST NOC)",
+    "name_en": "Ministry of Education, Science & Technology — NOC",
+    "primary_url": "https://noc.moest.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": null,
+    "governing_law_np": "विदेश अध्ययन गर्न जाने नेपाली विद्यार्थीहरूका लागि अनिवार्य No Objection Certificate (NOC)।",
+    "provenance": {
+      "source_authority": "Ministry of Education, Science & Technology, Nepal",
+      "source_url": "https://noc.moest.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "dop",
+    "name_np": "राहदानी विभाग (e-Passport)",
+    "name_en": "Department of Passports",
+    "primary_url": "https://nepalpassport.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": null,
+    "governing_law_np": "विद्युतीय राहदानी (e-Passport) आवेदन र नवीकरण (भिसा आवेदनका लागि कम्तीमा ६ महिना म्याद आवश्यक)।",
+    "provenance": {
+      "source_authority": "Department of Passports, Government of Nepal",
+      "source_url": "https://nepalpassport.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "consular",
+    "name_np": "कन्सुलर सेवा विभाग (NEATS र उद्धार)",
+    "name_en": "Department of Consular Services (NEATS & Rescue)",
+    "primary_url": "https://nepalconsular.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": "1152",
+    "governing_law_np": "कागजात प्रमाणीकरण (e-Attestation) र विदेशमा अलपत्र परेका नेपाली नागरिकको उद्धार समन्वय।",
+    "provenance": {
+      "source_authority": "Department of Consular Services, MoFA Nepal",
+      "source_url": "https://nepalconsular.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "mofa",
+    "name_np": "परराष्ट्र मन्त्रालय (MoFA Missions)",
+    "name_en": "Ministry of Foreign Affairs (MoFA)",
+    "primary_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "secondary_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": null,
+    "governing_law_np": "विदेशस्थित नेपाली दूतावास, महावाणिज्यदूतावास, संयुक्त राष्ट्रसंघीय नियोग र सह-प्रमाणीकरण क्षेत्राधिकार।",
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Government of Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "immigration",
+    "name_np": "अध्यागमन विभाग (Department of Immigration)",
+    "name_en": "Department of Immigration, Nepal",
+    "primary_url": "https://immigration.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": null,
+    "governing_law_np": "प्रस्थान र आगमन अध्यागमन नियमहरू।",
+    "provenance": {
+      "source_authority": "Department of Immigration, Government of Nepal",
+      "source_url": "https://immigration.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "authority_id": "cyber_bureau",
+    "name_np": "नेपाल प्रहरी साइबर ब्यूरो",
+    "name_en": "Nepal Police Cyber Bureau",
+    "primary_url": "https://cyberbureau.nepalpolice.gov.np/",
+    "secondary_url": null,
+    "sms_shortcode": null,
+    "sms_format_np": null,
+    "hotline": "100",
+    "governing_law_np": "अनलाइन भिसा, नक्कली रोजगारी अफर र सामाजिक सञ्जाल ठगी विरुद्ध उजुरी।",
+    "provenance": {
+      "source_authority": "Nepal Police Cyber Bureau",
+      "source_url": "https://cyberbureau.nepalpolice.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  }
+]

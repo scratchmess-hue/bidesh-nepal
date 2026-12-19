@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RedFlagRule",
+  "type": "object",
+  "required": ["rule_id", "module", "severity", "title_np", "explanation_np", "legal_basis_np", "provenance"],
+  "properties": {
+    "rule_id": { "type": "string" },
+    "module": { "type": "string", "enum": ["mrz", "qr_url", "pdf_metadata", "contact_payment", "nepal_fea_2064", "consistency"] },
+    "severity": { "type": "string", "enum": ["CRITICAL_RED_FLAG", "HIGH_RISK", "CAUTION"] },
+    "title_np": { "type": "string" },
+    "explanation_np": { "type": "string" },
+    "legal_basis_np": { "type": "string" },
+    "provenance": {
+      "type": "object",
+      "required": ["source_authority", "source_url", "last_verified_at", "verification_status"],
+      "properties": {
+        "source_authority": { "type": "string" },
+        "source_url": { "type": "string", "format": "uri" },
+        "last_verified_at": { "type": "string", "format": "date" },
+        "verification_status": { "type": "string", "enum": ["verified_official", "requires_official_portal_check"] }
+      }
+    }
+  }
+}

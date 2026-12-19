@@ -1,0 +1,600 @@
+[
+  {
+    "mission_id": "mofa_ktm_hq",
+    "mission_type": "mofa_hq",
+    "name_np": "परराष्ट्र मन्त्रालय / कन्सुलर सेवा विभाग, काठमाडौँ",
+    "name_en": "MoFA / Department of Consular Services, Kathmandu",
+    "host_country_iso2": "NP",
+    "city_en": "Kathmandu",
+    "city_np": "काठमाडौँ",
+    "official_portal_url": "https://nepalconsular.gov.np/",
+    "emergency_phone": "1152",
+    "accredited_countries_iso2": ["NP"],
+    "provenance": {
+      "source_authority": "Department of Consular Services, MoFA Nepal",
+      "source_url": "https://nepalconsular.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_ae_abudhabi",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, आबुधाबी (युएई)",
+    "name_en": "Embassy of Nepal, Abu Dhabi (UAE)",
+    "host_country_iso2": "AE",
+    "city_en": "Abu Dhabi",
+    "city_np": "आबुधाबी",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["AE"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_qa_doha",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, दोहा (कतार)",
+    "name_en": "Embassy of Nepal, Doha (Qatar)",
+    "host_country_iso2": "QA",
+    "city_en": "Doha",
+    "city_np": "दोहा",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["QA"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_sa_riyadh",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, रियाद (साउदी अरब)",
+    "name_en": "Embassy of Nepal, Riyadh (Saudi Arabia)",
+    "host_country_iso2": "SA",
+    "city_en": "Riyadh",
+    "city_np": "रियाद",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["SA", "YE"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "cg_sa_jeddah",
+    "mission_type": "consulate_general",
+    "name_np": "नेपाली महावाणिज्यदूतावास, जेद्दा (साउदी अरब)",
+    "name_en": "Consulate General of Nepal, Jeddah (Saudi Arabia)",
+    "host_country_iso2": "SA",
+    "city_en": "Jeddah",
+    "city_np": "जेद्दा",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": [],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_kw_kuwait",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, कुवेत सिटी (कुवेत)",
+    "name_en": "Embassy of Nepal, Kuwait City (Kuwait)",
+    "host_country_iso2": "KW",
+    "city_en": "Kuwait City",
+    "city_np": "कुवेत सिटी",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["KW", "IQ"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_om_muscat",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, मस्कट (ओमान)",
+    "name_en": "Embassy of Nepal, Muscat (Oman)",
+    "host_country_iso2": "OM",
+    "city_en": "Muscat",
+    "city_np": "मस्कट",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["OM"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_bh_manama",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, मनामा (बहराइन)",
+    "name_en": "Embassy of Nepal, Manama (Bahrain)",
+    "host_country_iso2": "BH",
+    "city_en": "Manama",
+    "city_np": "मनामा",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["BH"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_my_kl",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, क्वालालम्पुर (मलेसिया)",
+    "name_en": "Embassy of Nepal, Kuala Lumpur (Malaysia)",
+    "host_country_iso2": "MY",
+    "city_en": "Kuala Lumpur",
+    "city_np": "क्वालालम्पुर",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["MY", "BN", "ID", "PH"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_au_canberra",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, क्यानबेरा (अस्ट्रेलिया)",
+    "name_en": "Embassy of Nepal, Canberra (Australia)",
+    "host_country_iso2": "AU",
+    "city_en": "Canberra",
+    "city_np": "क्यानबेरा",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["AU", "NZ", "FJ", "PG", "SB", "VU", "WS", "TO", "KI", "MH", "FM", "NR", "PW", "TV"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_gb_london",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, लन्डन (बेलायत)",
+    "name_en": "Embassy of Nepal, London (United Kingdom)",
+    "host_country_iso2": "GB",
+    "city_en": "London",
+    "city_np": "लन्डन",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["GB", "IE", "MT"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_ca_ottawa",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, ओटावा (क्यानडा)",
+    "name_en": "Embassy of Nepal, Ottawa (Canada)",
+    "host_country_iso2": "CA",
+    "city_en": "Ottawa",
+    "city_np": "ओटावा",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["CA", "CU", "JM", "BS", "BB", "BZ", "AG", "DM", "GD", "KN", "LC", "VC", "TT", "HT", "DO"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_us_dc",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, वासिङ्टन डी.सी. (अमेरिका)",
+    "name_en": "Embassy of Nepal, Washington, D.C. (USA)",
+    "host_country_iso2": "US",
+    "city_en": "Washington, D.C.",
+    "city_np": "वासिङ्टन डी.सी.",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["US", "MX", "CR", "PA", "GT", "HN", "NI", "SV"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_jp_tokyo",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, टोकियो (जापान)",
+    "name_en": "Embassy of Nepal, Tokyo (Japan)",
+    "host_country_iso2": "JP",
+    "city_en": "Tokyo",
+    "city_np": "टोकियो",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["JP"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_kr_seoul",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, सोल (दक्षिण कोरिया)",
+    "name_en": "Embassy of Nepal, Seoul (South Korea)",
+    "host_country_iso2": "KR",
+    "city_en": "Seoul",
+    "city_np": "सोल",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["KR"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_de_berlin",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, बर्लिन (जर्मनी)",
+    "name_en": "Embassy of Nepal, Berlin (Germany)",
+    "host_country_iso2": "DE",
+    "city_en": "Berlin",
+    "city_np": "बर्लिन",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["DE", "PL", "CZ", "SK", "HU", "RO", "BG", "VA", "UA"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_fr_paris",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, पेरिस (फ्रान्स)",
+    "name_en": "Embassy of Nepal, Paris (France)",
+    "host_country_iso2": "FR",
+    "city_en": "Paris",
+    "city_np": "पेरिस",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["FR", "MC", "AD", "ES", "PT"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_be_brussels",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, ब्रसेल्स (बेल्जियम / EU)",
+    "name_en": "Embassy of Nepal, Brussels (Belgium / EU)",
+    "host_country_iso2": "BE",
+    "city_en": "Brussels",
+    "city_np": "ब्रसेल्स",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["BE", "NL", "LU"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_dk_copenhagen",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, कोपेनहेगन (डेनमार्क)",
+    "name_en": "Embassy of Nepal, Copenhagen (Denmark)",
+    "host_country_iso2": "DK",
+    "city_en": "Copenhagen",
+    "city_np": "कोपेनहेगन",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["DK", "SE", "NO", "FI", "IS", "EE", "LV", "LT"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_at_vienna",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, भियना (अस्ट्रिया)",
+    "name_en": "Embassy of Nepal, Vienna (Austria)",
+    "host_country_iso2": "AT",
+    "city_en": "Vienna",
+    "city_np": "भियना",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["AT", "HR", "SI", "BA", "RS", "ME", "MK", "AL", "GR"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_ch_geneva",
+    "mission_type": "un_mission",
+    "name_np": "संयुक्त राष्ट्रसंघका लागि स्थायी नियोग तथा दूतावास, जेनेभा (स्विट्जरल्यान्ड)",
+    "name_en": "Permanent Mission & Embassy of Nepal, Geneva (Switzerland)",
+    "host_country_iso2": "CH",
+    "city_en": "Geneva",
+    "city_np": "जेनेभा",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["CH", "LI", "IT", "SM"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_ru_moscow",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, मस्को (रसिया)",
+    "name_en": "Embassy of Nepal, Moscow (Russia)",
+    "host_country_iso2": "RU",
+    "city_en": "Moscow",
+    "city_np": "मस्को",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["RU", "BY", "KZ", "UZ", "KG", "TJ", "TM", "AZ", "AM", "GE", "MD"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_in_delhi",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, नयाँ दिल्ली (भारत)",
+    "name_en": "Embassy of Nepal, New Delhi (India)",
+    "host_country_iso2": "IN",
+    "city_en": "New Delhi",
+    "city_np": "नयाँ दिल्ली",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["IN", "BT", "AF"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_cn_beijing",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, बेइजिङ (चीन)",
+    "name_en": "Embassy of Nepal, Beijing (China)",
+    "host_country_iso2": "CN",
+    "city_en": "Beijing",
+    "city_np": "बेइजिङ",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["CN", "MN", "KP"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_th_bangkok",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, बैंकक (थाइल्यान्ड)",
+    "name_en": "Embassy of Nepal, Bangkok (Thailand)",
+    "host_country_iso2": "TH",
+    "city_en": "Bangkok",
+    "city_np": "बैंकक",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["TH", "SG", "VN", "KH", "LA", "TL"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_mm_yangon",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, याङ्गुन (म्यान्मार)",
+    "name_en": "Embassy of Nepal, Yangon (Myanmar)",
+    "host_country_iso2": "MM",
+    "city_en": "Yangon",
+    "city_np": "याङ्गुन",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["MM"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_bd_dhaka",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, ढाका (बंगलादेश)",
+    "name_en": "Embassy of Nepal, Dhaka (Bangladesh)",
+    "host_country_iso2": "BD",
+    "city_en": "Dhaka",
+    "city_np": "ढाका",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["BD"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_lk_colombo",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, कोलम्बो (श्रीलंका)",
+    "name_en": "Embassy of Nepal, Colombo (Sri Lanka)",
+    "host_country_iso2": "LK",
+    "city_en": "Colombo",
+    "city_np": "कोलम्बो",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["LK", "MV"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_pk_islamabad",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, इस्लामाबाद (पाकिस्तान)",
+    "name_en": "Embassy of Nepal, Islamabad (Pakistan)",
+    "host_country_iso2": "PK",
+    "city_en": "Islamabad",
+    "city_np": "इस्लामाबाद",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["PK", "IR", "TR"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_il_telaviv",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, तेल अभिव (इजरायल)",
+    "name_en": "Embassy of Nepal, Tel Aviv (Israel)",
+    "host_country_iso2": "IL",
+    "city_en": "Tel Aviv",
+    "city_np": "तेल अभिव",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["IL", "CY"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_eg_cairo",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, कायरो (इजिप्ट)",
+    "name_en": "Embassy of Nepal, Cairo (Egypt)",
+    "host_country_iso2": "EG",
+    "city_en": "Cairo",
+    "city_np": "कायरो",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["EG", "JO", "LB", "SY", "LY", "SD", "SS", "TN", "DZ", "MA", "ET", "ER", "DJ", "SO"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_za_pretoria",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, प्रिटोरिया (दक्षिण अफ्रिका)",
+    "name_en": "Embassy of Nepal, Pretoria (South Africa)",
+    "host_country_iso2": "ZA",
+    "city_en": "Pretoria",
+    "city_np": "प्रिटोरिया",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": [
+      "ZA", "KE", "TZ", "UG", "RW", "BI", "ZW", "ZM", "MW", "MZ", "BW", "NA", "SZ", "LS", "MG", "MU", "SC", "KM",
+      "NG", "GH", "CM", "SN", "CI", "ML", "NE", "BF", "TG", "BJ", "GN", "SL", "LR", "GM", "GW", "CV", "MR", "TD",
+      "CF", "CG", "CD", "GA", "GQ", "ST", "AO"
+    ],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "mission_id": "emb_br_brasilia",
+    "mission_type": "embassy",
+    "name_np": "नेपाली राजदूतावास, ब्रासिलिया (ब्राजिल)",
+    "name_en": "Embassy of Nepal, Brasilia (Brazil)",
+    "host_country_iso2": "BR",
+    "city_en": "Brasilia",
+    "city_np": "ब्रासिलिया",
+    "official_portal_url": "https://mofa.gov.np/pages/diplomatic-missions-25/",
+    "emergency_phone": null,
+    "accredited_countries_iso2": ["BR", "AR", "CL", "CO", "PE", "VE", "EC", "BO", "PY", "UY", "GY", "SR"],
+    "provenance": {
+      "source_authority": "Ministry of Foreign Affairs, Nepal",
+      "source_url": "https://mofa.gov.np/pages/concurrent-accreditation-20/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "mrz_vectors": [
+    {
+      "name": "valid_td3_passport_spec",
+      "line1": "P<UTOERIKSSON<<ANNA<MARIA<<<<<<<<<<<<<<<<<<<",
+      "line2": "L898902C36UTO7408122F1204159ZE184226B<<<<<10",
+      "expected_valid": true
+    },
+    {
+      "name": "tampered_td3_dob_digit",
+      "line1": "P<UTOERIKSSON<<ANNA<MARIA<<<<<<<<<<<<<<<<<<<",
+      "line2": "L898902C36UTO7408132F1204159ZE184226B<<<<<10",
+      "expected_valid": false
+    }
+  ],
+  "qr_url_vectors": [
+    { "url": "https://smartservices.icp.gov.ae/echannels/web/client/default.html", "expected_spoof": false },
+    { "url": "https://icp-uae-check.com/verify?id=123", "expected_spoof": true },
+    { "url": "https://bit.ly/3xFakeVisa", "expected_spoof": true },
+    { "url": "http://portal.moi.gov.qa/verify", "expected_spoof": true },
+    { "url": "VALID VISA NO 998877", "expected_spoof": true }
+  ],
+  "pdf_metadata_vectors": [
+    { "creator": "Canva", "producer": "Canva PDF", "expected_flag": true },
+    { "creator": "Adobe Photoshop 24.0", "producer": "Adobe PDF library", "expected_flag": true },
+    { "creator": "Oracle BI Publisher", "producer": "iText 5.5", "expected_flag": false }
+  ],
+  "fea_2064_vectors": [
+    { "text": "Visit visa ma gayera work visa change garne 100% guarantee", "expected_rule": "VISIT_VISA_WORK_TRAP" },
+    { "text": "Send visa fee to personal eSewa 9800000000 or IME Remit", "expected_rule": "PERSONAL_PAYMENT_DEMAND" },
+    { "text": "Contact Embassy Visa Officer at embassy.uae.official@gmail.com", "expected_rule": "FREE_WEBMAIL_OFFICIAL_CLAIM" }
+  ]
+}

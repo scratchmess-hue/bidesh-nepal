@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CountryRecord",
+  "type": "object",
+  "required": [
+    "iso2", "iso3", "name_en", "name_np", "search_aliases", "continent_np",
+    "continent_en", "lat", "lon", "currency_code", "is_top_corridor",
+    "passport_entry_type", "responsible_mission_id", "provenance"
+  ],
+  "properties": {
+    "iso2": { "type": "string", "minLength": 2, "maxLength": 2 },
+    "iso3": { "type": "string", "minLength": 3, "maxLength": 3 },
+    "name_en": { "type": "string" },
+    "name_np": { "type": "string" },
+    "search_aliases": { "type": "string" },
+    "continent_np": { "type": "string" },
+    "continent_en": { "type": "string" },
+    "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+    "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+    "currency_code": { "type": "string", "minLength": 3, "maxLength": 3 },
+    "is_top_corridor": { "type": "boolean" },
+    "passport_entry_type": { "type": "string", "enum": ["visa_required", "evisa", "on_arrival", "visa_free"] },
+    "responsible_mission_id": { "type": "string" },
+    "official_visa_portal_url": { "type": ["string", "null"] },
+    "status_check_url": { "type": ["string", "null"] },
+    "provenance": {
+      "type": "object",
+      "required": ["source_authority", "source_url", "last_verified_at", "verification_status"],
+      "properties": {
+        "source_authority": { "type": "string" },
+        "source_url": { "type": "string", "format": "uri" },
+        "last_verified_at": { "type": "string", "format": "date" },
+        "verification_status": { "type": "string", "enum": ["verified_official", "requires_official_portal_check"] }
+      }
+    }
+  }
+}

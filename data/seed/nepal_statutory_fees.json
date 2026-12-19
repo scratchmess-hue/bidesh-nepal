@@ -1,0 +1,121 @@
+[
+  {
+    "fee_id": "np_dofe_welfare_fund",
+    "country_iso2": "NP",
+    "pathway_type": "work",
+    "label_np": "वैदेशिक रोजगार कल्याणकारी कोष (DoFE / FEB)",
+    "label_en": "Foreign Employment Welfare Fund",
+    "currency_code": "NPR",
+    "amount_minor": 150000,
+    "is_estimate": false,
+    "notes_np": "३ वर्षसम्मको श्रम स्वीकृतिका लागि रु. १,५०० (३ वर्षभन्दा बढीका लागि आधिकारिक पोर्टलमा दर जाँच गर्नुहोस्)।",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment / Foreign Employment Board",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "verified_official"
+    }
+  },
+  {
+    "fee_id": "np_epassport_fee",
+    "country_iso2": "NP",
+    "pathway_type": "all",
+    "label_np": "विद्युतीय राहदानी शुल्क (जिल्ला / विभाग द्रुत सेवा)",
+    "label_en": "Nepal e-Passport Fee (Regular / Urgent)",
+    "currency_code": "NPR",
+    "amount_minor": null,
+    "is_estimate": false,
+    "notes_np": "राहदानी विभागको आधिकारिक पोर्टलमा अद्यावधिक दर यकिन गर्नुहोस्।",
+    "provenance": {
+      "source_authority": "Department of Passports, Nepal",
+      "source_url": "https://nepalpassport.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "requires_official_portal_check"
+    }
+  },
+  {
+    "fee_id": "np_moest_noc_fee",
+    "country_iso2": "NP",
+    "pathway_type": "student",
+    "label_np": "शिक्षा मन्त्रालय एनओसी (NOC) शुल्क",
+    "label_en": "MoEST No Objection Certificate (NOC) Fee",
+    "currency_code": "NPR",
+    "amount_minor": null,
+    "is_estimate": false,
+    "notes_np": "आधिकारिक NOC पोर्टलमा अद्यावधिक शुल्क यकिन गर्नुहोस्।",
+    "provenance": {
+      "source_authority": "Ministry of Education, Science & Technology, Nepal",
+      "source_url": "https://noc.moest.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "requires_official_portal_check"
+    }
+  },
+  {
+    "fee_id": "np_term_life_insurance",
+    "country_iso2": "NP",
+    "pathway_type": "work",
+    "label_np": "म्यादी जीवन बीमा (उमेर र अवधि अनुसार)",
+    "label_en": "Mandatory Term Life Insurance (Age & Term Tiered)",
+    "currency_code": "NPR",
+    "amount_minor": null,
+    "is_estimate": false,
+    "notes_np": "वैदेशिक रोजगार ऐन २०६४ दफा १४ बमोजिम अनिवार्य। उमेर समूह अनुसार बीमा प्रिमियम फरक हुन्छ; FEIMS पोर्टलमा यकिन गर्नुहोस्।",
+    "provenance": {
+      "source_authority": "Department of Foreign Employment (FEIMS)",
+      "source_url": "https://feims.dofe.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "requires_official_portal_check"
+    }
+  },
+  {
+    "fee_id": "np_ssf_foreign_emp",
+    "country_iso2": "NP",
+    "pathway_type": "work",
+    "label_np": "सामाजिक सुरक्षा कोष (SSF न्यूनतम २१.३३% योगदान)",
+    "label_en": "Social Security Fund (SSF Foreign Employment)",
+    "currency_code": "NPR",
+    "amount_minor": null,
+    "is_estimate": false,
+    "notes_np": "सरकारले तोकेको न्यूनतम आधारभूत पारिश्रमिकको न्यूनतम २१.३३% योगदान। आधिकारिक SSF पोर्टलमा यकिन गर्नुहोस्।",
+    "provenance": {
+      "source_authority": "Social Security Fund, Government of Nepal",
+      "source_url": "https://ssf.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "requires_official_portal_check"
+    }
+  },
+  {
+    "fee_id": "np_pdot_training",
+    "country_iso2": "NP",
+    "pathway_type": "work",
+    "label_np": "पूर्व-प्रस्थान अभिमुखीकरण तालिम (PDOT)",
+    "label_en": "Pre-Departure Orientation Training (PDOT)",
+    "currency_code": "NPR",
+    "amount_minor": null,
+    "is_estimate": false,
+    "notes_np": "वैदेशिक रोजगार ऐन २०६४ दफा २७ बमोजिम अनिवार्य। आधिकारिक DoFE/FEB पोर्टलमा दर यकिन गर्नुहोस्।",
+    "provenance": {
+      "source_authority": "Foreign Employment Board / DoFE",
+      "source_url": "https://www.feb.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "requires_official_portal_check"
+    }
+  },
+  {
+    "fee_id": "np_consular_attestation",
+    "country_iso2": "NP",
+    "pathway_type": "all",
+    "label_np": "कन्सुलर कागजात प्रमाणीकरण (NEATS e-Attestation)",
+    "label_en": "Department of Consular Services e-Attestation",
+    "currency_code": "NPR",
+    "amount_minor": null,
+    "is_estimate": false,
+    "notes_np": "आधिकारिक कन्सुलर पोर्टलमा अद्यावधिक दर यकिन गर्नुहोस्।",
+    "provenance": {
+      "source_authority": "Department of Consular Services, Nepal",
+      "source_url": "https://nepalconsular.gov.np/",
+      "last_verified_at": "2026-12-20",
+      "verification_status": "requires_official_portal_check"
+    }
+  }
+]

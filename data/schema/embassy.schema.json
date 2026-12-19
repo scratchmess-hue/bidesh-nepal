@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EmbassyMission",
+  "type": "object",
+  "required": ["mission_id", "mission_type", "name_np", "name_en", "host_country_iso2", "accredited_countries_iso2", "provenance"],
+  "properties": {
+    "mission_id": { "type": "string" },
+    "mission_type": { "type": "string", "enum": ["embassy", "consulate_general", "un_mission", "mofa_hq"] },
+    "name_np": { "type": "string" },
+    "name_en": { "type": "string" },
+    "host_country_iso2": { "type": "string" },
+    "city_en": { "type": "string" },
+    "city_np": { "type": "string" },
+    "official_portal_url": { "type": ["string", "null"] },
+    "emergency_phone": { "type": ["string", "null"] },
+    "accredited_countries_iso2": { "type": "array", "items": { "type": "string" } },
+    "provenance": {
+      "type": "object",
+      "required": ["source_authority", "source_url", "last_verified_at", "verification_status"],
+      "properties": {
+        "source_authority": { "type": "string" },
+        "source_url": { "type": "string", "format": "uri" },
+        "last_verified_at": { "type": "string", "format": "date" },
+        "verification_status": { "type": "string", "enum": ["verified_official", "requires_official_portal_check"] }
+      }
+    }
+  }
+}
