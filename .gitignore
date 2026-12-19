@@ -6,6 +6,7 @@ __pycache__/
 
 # Android / Build
 .local_build/
+.extra_deps/
 *.aab
 *.apks
 *.idsig

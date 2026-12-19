@@ -2,11 +2,11 @@
   "manifest": {
     "pack_version": "1.0.0",
     "db_filename": "bidesh_content_v1.db",
-    "sha256": "05a90b2d22b22228a7c99b9d4b17c31f215ffc6dd2e8b1e31a6a36ac93580e31",
+    "sha256": "0d4e7dd99a341125c9930d8ad4f21900e00da0113859b950aedabd9f0812c036",
     "countries_count": 195,
     "missions_count": 33,
     "pathways_count": 11,
-    "built_at": "2026-12-19T18:44:28Z"
+    "built_at": "2026-12-19T19:00:45Z"
   },
-  "signature_b64": "g0DT3486UZO6ic5KHvo4AbwuzpHzLY80CQInQhc52O9CT/EC4yykLTHhwZFjpsVIM28F9V9MHRpkCnQh/mGQBQ=="
+  "signature_b64": "LPxY9X20ghgGzkr/Sba7K+0GdoLrkICHioCjFoNpuS7kkq7k8sijATZcsEhmKpUF+BpAJYDLJRHZZ7fzEI8UAA=="
 }

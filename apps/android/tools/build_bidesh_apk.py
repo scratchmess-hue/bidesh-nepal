@@ -1,4 +1,4 @@
-"""Build, JUnit Test, DEX (Google D8), Package (aapt2 + AndroidX Compose), & Sign BIDESH APK on Android ARM64."""
+"""Build, JUnit Test, DEX (Google D8), 4-Byte Aligned Package (aapt2 + AndroidX Compose + META-INF/services), & Sign BIDESH APK v1.0.1."""
 from __future__ import annotations
 
 import math
@@ -16,10 +16,12 @@ WORKSPACE = REPO_ROOT.parent
 TOOLCHAIN = WORKSPACE / ".android_toolchain"
 TC_KOTLIN = TOOLCHAIN / "kotlin"
 TC_DEPS = TOOLCHAIN / "omni_deps"
-EXTRA_DEPS = WORKSPACE / "chyau-rakshak-nepal" / ".extra_deps"
+EXTRA_DEPS = REPO_ROOT / ".extra_deps"
 AAPT2_BIN = "/data/data/com.vscodroid/pc/usr/bin/aapt2"
 BUILD_DIR = REPO_ROOT / ".local_build"
 DIST_DIR = REPO_ROOT / "dist"
+VERSION_CODE = "2"
+VERSION_NAME = "1.0.1"
 
 
 def _png_chunk(ctype: bytes, payload: bytes) -> bytes:
@@ -48,10 +50,8 @@ def generate_bidesh_icon(out_path: Path, size: int = 192) -> None:
                 continue
             alpha = 255 if dist <= 0 else int(max(0.0, min(1.0, 1.2 - dist)) * 255)
 
-            # Maroon base
             r, g, b = 110, 20, 35
             d_center = math.hypot(dx, dy)
-            # Gold passport emblem ring + meridian
             if abs(d_center - size * 0.28) < size * 0.032 or abs(d_center - size * 0.38) < size * 0.015:
                 r, g, b = 212, 175, 55
             elif d_center < size * 0.28 and (abs(dx) < size * 0.018 or abs(dy) < size * 0.018):
@@ -66,57 +66,89 @@ def generate_bidesh_icon(out_path: Path, size: int = 192) -> None:
     out_path.write_bytes(png)
 
 
-def run_aapt2(args: list[str]) -> None:
-    res = subprocess.run(["pc-run", AAPT2_BIN, "--", *args], capture_output=True, text=True)
-    if res.returncode != 0:
-        raise RuntimeError(f"aapt2 failed: {res.stdout}\n{res.stderr}")
-    if '"exitCode": 0' not in res.stdout and '"exitCode":0' not in res.stdout:
-        raise RuntimeError(f"aapt2 pc-run error:\n{res.stdout}\n{res.stderr}")
+def _parse_cp_r_fields(data: bytes) -> list[tuple[str, str]]:
+    """Extract (R$kind_class, field_name) referenced in a JVM .class constant pool."""
+    if len(data) < 10 or data[:4] != b"\xca\xfe\xba\xbe":
+        return []
+    cp_count = struct.unpack(">H", data[8:10])[0]
+    pos = 10
+    cp: list[tuple | None] = [None] * cp_count
+    i = 1
+    while i < cp_count:
+        tag = data[pos]
+        pos += 1
+        if tag == 1:
+            ln = struct.unpack(">H", data[pos:pos + 2])[0]
+            pos += 2
+            cp[i] = ("Utf8", data[pos:pos + ln].decode("utf-8", "replace"))
+            pos += ln
+        elif tag in (3, 4):
+            pos += 4
+        elif tag in (5, 6):
+            pos += 8
+            i += 1
+        elif tag in (7, 8, 16, 19, 20):
+            idx = struct.unpack(">H", data[pos:pos + 2])[0]
+            pos += 2
+            cp[i] = (tag, idx)
+        elif tag in (9, 10, 11, 12, 17, 18):
+            a, b = struct.unpack(">HH", data[pos:pos + 4])
+            pos += 4
+            cp[i] = (tag, a, b)
+        elif tag == 15:
+            pos += 3
+        else:
+            break
+        i += 1
+    out: list[tuple[str, str]] = []
+    for item in cp:
+        if item and item[0] == 9:
+            cls_e = cp[item[1]]
+            nat_e = cp[item[2]]
+            if cls_e and nat_e and cls_e[0] == 7 and nat_e[0] == 12:
+                cls_utf = cp[cls_e[1]]
+                fld_utf = cp[nat_e[1]]
+                if cls_utf and fld_utf:
+                    cls_name = cls_utf[1]
+                    if "/R$" in cls_name:
+                        out.append((cls_name, fld_utf[1]))
+    return out
 
 
-def collect_dep_jars() -> list[Path]:
-    jars: list[Path] = []
-    for d in (TC_DEPS, EXTRA_DEPS):
-        if d.exists():
-            jars.extend(sorted(d.glob("*.jar")))
-    return jars
-
-
-def generate_androidx_stub_resources(jars: list[Path], res_values_dir: Path) -> dict[str, dict[str, set[str]]]:
-    import re
+def collect_androidx_r_refs(jars: list[Path]) -> dict[str, dict[str, set[str]]]:
     by_pkg: dict[str, dict[str, set[str]]] = {}
-    strings, ids, bools, integers, dimens, colors, styles = set(), set(), set(), set(), set(), set(), set()
-
-    for jar in jars:
-        with zipfile.ZipFile(jar, "r") as zf:
-            for name in zf.namelist():
-                if not (name.endswith(".class") and "/R$" in name):
+    for j in jars:
+        if not j.exists():
+            continue
+        with zipfile.ZipFile(j) as z:
+            for n in z.namelist():
+                if not n.endswith(".class"):
                     continue
-                pkg = name.rsplit("/R$", 1)[0].replace("/", ".")
-                kind = name.rsplit("/R$", 1)[1].removesuffix(".class")
-                data = zf.read(name)
-                tokens = set(re.findall(rb"[A-Za-z_][A-Za-z0-9_]{2,}", data))
-                pkg_map = by_pkg.setdefault(pkg, {})
-                fld_set = pkg_map.setdefault(kind, set())
-                for t_bytes in tokens:
-                    t = t_bytes.decode("ascii", errors="ignore")
-                    if t in ("java", "lang", "Object", "ConstantValue", "Code", "LineNumberTable", "SourceFile", "R", kind):
-                        continue
-                    fld_set.add(t)
-                    if kind == "string":
-                        strings.add(t)
-                    elif kind == "id":
-                        ids.add(t)
-                    elif kind == "bool":
-                        bools.add(t)
-                    elif kind == "integer":
-                        integers.add(t)
-                    elif kind == "dimen":
-                        dimens.add(t)
-                    elif kind == "color":
-                        colors.add(t)
-                    elif kind == "style":
-                        styles.add(t)
+                for cls, fld in _parse_cp_r_fields(z.read(n)):
+                    pkg_path, r_inner = cls.split("/R$", 1)
+                    pkg = pkg_path.replace("/", ".")
+                    by_pkg.setdefault(pkg, {}).setdefault(r_inner, set()).add(fld)
+    return by_pkg
+
+
+def emit_androidx_xml_resources(by_pkg: dict[str, dict[str, set[str]]], res_values_dir: Path) -> None:
+    """Emit real Android XML resources for all string/id/bool/integer/dimen/color/style refs so resources.arsc has real entries."""
+    strings: set[str] = set()
+    ids: set[str] = set()
+    bools: set[str] = set()
+    integers: set[str] = set()
+    dimens: set[str] = set()
+    colors: set[str] = set()
+    styles: set[str] = set()
+
+    for kinds in by_pkg.values():
+        strings.update(kinds.get("string", ()))
+        ids.update(kinds.get("id", ()))
+        bools.update(kinds.get("bool", ()))
+        integers.update(kinds.get("integer", ()))
+        dimens.update(kinds.get("dimen", ()))
+        colors.update(kinds.get("color", ()))
+        styles.update(kinds.get("style", ()))
 
     lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
     for s in sorted(strings):
@@ -138,7 +170,6 @@ def generate_androidx_stub_resources(jars: list[Path], res_values_dir: Path) -> 
 
     res_values_dir.mkdir(parents=True, exist_ok=True)
     (res_values_dir / "androidx_deps.xml").write_text("\n".join(lines), encoding="utf-8")
-    return by_pkg
 
 
 def fill_missing_r_java_stubs(by_pkg: dict[str, dict[str, set[str]]], gen_dir: Path) -> None:
@@ -161,6 +192,14 @@ def fill_missing_r_java_stubs(by_pkg: dict[str, dict[str, set[str]]], gen_dir: P
             if extra_blocks:
                 idx = existing.rfind("}")
                 r_java.write_text(existing[:idx] + "\n" + "\n".join(extra_blocks) + "\n}\n", encoding="utf-8")
+
+
+def run_aapt2(args: list[str]) -> None:
+    res = subprocess.run(["pc-run", AAPT2_BIN, "--", *args], capture_output=True, text=True)
+    if res.returncode != 0:
+        raise RuntimeError(f"aapt2 failed: {res.stdout}\n{res.stderr}")
+    if '"exitCode": 0' not in res.stdout and '"exitCode":0' not in res.stdout:
+        raise RuntimeError(f"aapt2 pc-run error:\n{res.stdout}\n{res.stderr}")
 
 
 def run_unit_tests() -> None:
@@ -205,43 +244,62 @@ def build_apk() -> Path:
         shutil.rmtree(build_apk_dir)
     build_apk_dir.mkdir(parents=True)
 
+    required_dep_names = [
+        "activity-compose.jar",
+        "androidx-activity.jar",
+        "androidx-biometric.jar",
+        "androidx-core.jar",
+        "androidx-fragment.jar",
+        "annotation.jar",
+        "compose-animation-core.jar",
+        "compose-animation.jar",
+        "compose-foundation-layout.jar",
+        "compose-foundation.jar",
+        "compose-material3.jar",
+        "compose-runtime-saveable.jar",
+        "compose-runtime.jar",
+        "compose-ui-geometry.jar",
+        "compose-ui-graphics.jar",
+        "compose-ui-text.jar",
+        "compose-ui-unit.jar",
+        "compose-ui.jar",
+        "lifecycle-common.jar",
+        "lifecycle-runtime.jar",
+        "lifecycle-viewmodel.jar",
+        "listenablefuture.jar",
+        "savedstate.jar",
+    ]
+    omni_jars = [TC_DEPS / n for n in required_dep_names if (TC_DEPS / n).exists()]
+    extra_jars = sorted(EXTRA_DEPS.glob("*.jar")) if EXTRA_DEPS.exists() else []
+    by_pkg = collect_androidx_r_refs(omni_jars + extra_jars)
+
+    print(f"[2/6] Linking resources with aapt2 ({len(by_pkg)} AndroidX R packages)...", flush=True)
     res_stage = build_apk_dir / "res_stage"
     shutil.copytree(ANDROID_ROOT / "app/src/main/res", res_stage)
     generate_bidesh_icon(res_stage / "mipmap-xxxhdpi/ic_launcher.png", 192)
     generate_bidesh_icon(res_stage / "mipmap-xhdpi/ic_launcher.png", 96)
+    emit_androidx_xml_resources(by_pkg, res_stage / "values")
 
-    dep_jars = collect_dep_jars()
-    print(f"[2/6] Linking resources with aapt2 ({len(dep_jars)} AndroidX/Compose jars)...", flush=True)
-    by_pkg = generate_androidx_stub_resources(dep_jars, res_stage / "values")
-
-    compiled_res = build_apk_dir / "compiled_res"
-    compiled_res.mkdir()
-    res_files = [str(p) for p in res_stage.rglob("*") if p.is_file()]
-    run_aapt2(["compile", "-o", str(compiled_res), *res_files])
-
+    res_flat = build_apk_dir / "res.zip"
     gen_java = build_apk_dir / "gen_java"
     gen_java.mkdir()
-    res_apk = build_apk_dir / "resources.ap_"
-    flat_files = [str(p) for p in compiled_res.glob("*.flat")]
-    pkg_args = []
-    for pkg in sorted(by_pkg.keys()):
-        if pkg != "np.org.bidesh":
-            pkg_args.extend(["--extra-packages", pkg])
+    res_ap = build_apk_dir / "resources.ap_"
+    run_aapt2(["compile", "--dir", str(res_stage), "-o", str(res_flat)])
 
+    extra_pkgs_arg = ":".join(sorted(by_pkg.keys()))
     run_aapt2([
         "link",
         "-I", str(TOOLCHAIN / "android-35.jar"),
         "--manifest", str(ANDROID_ROOT / "app/src/main/AndroidManifest.xml"),
         "-A", str(ANDROID_ROOT / "app/src/main/assets"),
+        "--java", str(gen_java),
+        "--extra-packages", extra_pkgs_arg,
         "--min-sdk-version", "26",
         "--target-sdk-version", "35",
-        "--version-code", "1",
-        "--version-name", "1.0.0",
-        "--java", str(gen_java),
-        *pkg_args,
-        "--auto-add-overlay",
-        "-o", str(res_apk),
-        *flat_files,
+        "--version-code", VERSION_CODE,
+        "--version-name", VERSION_NAME,
+        "-o", str(res_ap),
+        str(res_flat),
     ])
     fill_missing_r_java_stubs(by_pkg, gen_java)
 
@@ -249,23 +307,23 @@ def build_apk() -> Path:
     r_classes = build_apk_dir / "r_classes"
     r_classes.mkdir()
     r_java_files = [str(p) for p in gen_java.rglob("*.java")]
-    subprocess.run(
-        ["javac", "--release", "17", "-d", str(r_classes), *r_java_files],
-        check=True,
-    )
+    subprocess.run(["javac", "--release", "17", "-d", str(r_classes), *r_java_files], check=True)
+    r_jar = build_apk_dir / "r_classes.jar"
+    subprocess.run(["jar", "cf", str(r_jar), "-C", str(r_classes), "."], check=True)
 
-    kt_classes = build_apk_dir / "kt_classes"
-    kt_classes.mkdir()
+    app_jar = build_apk_dir / "bidesh-app.jar"
     compiler_cp = ":".join(
         str(TC_KOTLIN / j)
         for j in ("kotlin-compiler-embeddable.jar", "kotlin-stdlib.jar", "kotlin-reflect.jar", "kotlinx-coroutines-core.jar", "annotations.jar")
     )
     app_cp = ":".join([
         str(TOOLCHAIN / "android-35.jar"),
-        str(r_classes),
+        str(r_jar),
         str(TC_KOTLIN / "kotlin-stdlib.jar"),
         str(TC_KOTLIN / "kotlinx-coroutines-core.jar"),
-        *[str(j) for j in dep_jars],
+        str(TC_KOTLIN / "annotations.jar"),
+        *[str(j) for j in omni_jars],
+        *[str(j) for j in extra_jars],
     ])
     kt_files = [str(p) for p in (ANDROID_ROOT / "app/src/main/kotlin").rglob("*.kt")]
     subprocess.run(
@@ -275,46 +333,79 @@ def build_apk() -> Path:
             "-no-stdlib", "-no-reflect", "-jvm-target", "17",
             f"-Xplugin={TC_KOTLIN / 'kotlin-compose-plugin.jar'}",
             "-classpath", app_cp,
-            "-d", str(kt_classes),
+            "-d", str(app_jar),
             *kt_files,
         ],
         check=True,
     )
 
-    print("[4/6] Dexing classes with Google D8...", flush=True)
+    print("[4/6] Dexing classes with Google D8 (--release)...", flush=True)
     dex_out = build_apk_dir / "dex"
     dex_out.mkdir()
-    r_jar = build_apk_dir / "r_classes.jar"
-    kt_jar = build_apk_dir / "kt_classes.jar"
-    subprocess.run(["jar", "cf", str(r_jar), "-C", str(r_classes), "."], check=True)
-    subprocess.run(["jar", "cf", str(kt_jar), "-C", str(kt_classes), "."], check=True)
-
     d8_inputs = [
-        str(kt_jar),
+        str(app_jar),
         str(r_jar),
         str(TC_KOTLIN / "kotlin-stdlib.jar"),
         str(TC_KOTLIN / "kotlinx-coroutines-core.jar"),
-        *[str(j) for j in dep_jars],
+        *[str(j) for j in omni_jars],
+        *[str(j) for j in extra_jars],
     ]
     subprocess.run(
         [
             "java", "-Xmx1536m", "-cp", str(TOOLCHAIN / "r8.jar"),
             "com.android.tools.r8.D8",
-            "--min-api", "26",
+            "--release", "--min-api", "26",
             "--lib", str(TOOLCHAIN / "android-35.jar"),
             "--output", str(dex_out),
             *d8_inputs,
         ],
         check=True,
     )
+    dex_files = sorted(dex_out.glob("classes*.dex"))
+    assert dex_files, "D8 produced no DEX files!"
+    print(f"      Generated {len(dex_files)} DEX file(s)", flush=True)
 
-    print("[5/6] Packaging & signing Bidesh-v1.0.0.apk...", flush=True)
+    print("[5/6] Packaging 4-byte aligned unsigned APK with META-INF/services...", flush=True)
     unsigned_apk = build_apk_dir / "bidesh-unsigned.apk"
-    shutil.copy2(res_apk, unsigned_apk)
-    with zipfile.ZipFile(unsigned_apk, "a", compression=zipfile.ZIP_DEFLATED) as zf:
-        for dex_file in sorted(dex_out.glob("classes*.dex")):
-            zf.write(dex_file, dex_file.name)
+    entries: list[tuple[str, bytes, bool]] = []
+    with zipfile.ZipFile(res_ap, "r") as zin:
+        for info in zin.infolist():
+            data = zin.read(info.filename)
+            store = info.filename == "resources.arsc" or info.filename.endswith(".png")
+            entries.append((info.filename, data, store))
+    for df in dex_files:
+        entries.append((df.name, df.read_bytes(), False))
+    for ej in extra_jars:
+        with zipfile.ZipFile(ej, "r") as zj:
+            for name in zj.namelist():
+                if name.startswith("META-INF/services/") and not name.endswith("/"):
+                    entries.append((name, zj.read(name), False))
 
+    buf = bytearray()
+    central = bytearray()
+    for name, data, store in entries:
+        name_b = name.encode("utf-8")
+        crc = zlib.crc32(data) & 0xFFFFFFFF
+        if store:
+            method, comp = 0, data
+            pad_len = (-(len(buf) + 30 + len(name_b))) % 4
+            extra = b"\x00" * pad_len
+        else:
+            method = 8
+            co = zlib.compressobj(9, zlib.DEFLATED, -15)
+            comp = co.compress(data) + co.flush()
+            extra = b""
+        local_off = len(buf)
+        buf += struct.pack("<IHHHHHIIIHH", 0x04034B50, 20, 0, method, 0, 0, crc, len(comp), len(data), len(name_b), len(extra))
+        buf += name_b + extra + comp
+        central += struct.pack("<IHHHHHHIIIHHHHHII", 0x02014B50, 20, 20, 0, method, 0, 0, crc, len(comp), len(data), len(name_b), 0, 0, 0, 0, 0, local_off)
+        central += name_b
+    cd_off = len(buf)
+    buf += central
+    buf += struct.pack("<IHHHHIIH", 0x06054B50, 0, 0, len(entries), len(entries), len(central), cd_off, 0)
+    unsigned_apk.write_bytes(bytes(buf))
+
+    print("[6/6] Signing & verifying Bidesh-v1.0.1.apk (v2+v3)...", flush=True)
     keystore = ANDROID_ROOT / "bidesh-release.keystore"
     if not keystore.exists():
         subprocess.run(
@@ -337,7 +428,7 @@ def build_apk() -> Path:
     )
 
     DIST_DIR.mkdir(parents=True, exist_ok=True)
-    signed_apk = DIST_DIR / "Bidesh-v1.0.0.apk"
+    signed_apk = DIST_DIR / f"Bidesh-v{VERSION_NAME}.apk"
     res = subprocess.run(
         [
             "java", "-cp", f"{signer_dir}:{TOOLCHAIN / 'apksig.jar'}",
@@ -349,10 +440,11 @@ def build_apk() -> Path:
         text=True,
     )
     print("     ", res.stdout.strip(), flush=True)
-    dl_apk = Path("/sdcard/Download/Bidesh-v1.0.0.apk")
+
+    dl_apk = Path(f"/sdcard/Download/Bidesh-v{VERSION_NAME}.apk")
     if dl_apk.parent.exists():
         shutil.copy2(signed_apk, dl_apk)
-    print(f"[6/6] SUCCESS: Signed APK ready at {signed_apk} ({signed_apk.stat().st_size // 1024} KB)", flush=True)
+    print(f"SUCCESS: Signed APK ready at {signed_apk} ({signed_apk.stat().st_size // 1024} KB)", flush=True)
     return signed_apk
 
 

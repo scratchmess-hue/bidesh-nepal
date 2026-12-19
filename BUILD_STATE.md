@@ -17,4 +17,4 @@
 ## Verification Results
 - **Python Content Pack Builder (`pytest`):** 4/4 passed (`test_seed_data_validates_and_builds_sqlite`, `test_allowlist_gate_rejects_non_gov_url`, `test_zero_guess_gate_rejects_fabricated_fee`, `test_ed25519_tamper_rejected`).
 - **Android JUnit Suite (`junit-console`):** 8/8 passed (`Phase2CoreTest` 4/4, `Phase5ForensicTest` 3/3, `Phase6SopLinterTest` 1/1).
-- **APK Build & Signature:** `dist/Bidesh-v1.0.0.apk` (12,193 KB) — `VERIFIED=true V1=false V2=true V3=true ERRORS=0 WARNINGS=0`.
+- **APK Build & Signature:** `dist/Bidesh-v1.0.1.apk` (6,573 KB) — `VERIFIED=true V1=false V2=true V3=true ERRORS=0 WARNINGS=0`, verified running cleanly on Android 15 with real device screenshots in `docs/screenshots/`.

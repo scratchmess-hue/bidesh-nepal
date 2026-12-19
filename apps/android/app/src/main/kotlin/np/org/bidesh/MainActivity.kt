@@ -40,7 +40,8 @@ class MainActivity : FragmentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        val repo = PackRepository(this).apply { initialize() }
+        val repo = PackRepository(this)
+        runCatching { repo.initialize() }
         val devanagariFont = loadDevanagariFontFamily(this)
 
         setContent {

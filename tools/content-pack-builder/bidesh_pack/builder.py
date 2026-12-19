@@ -166,13 +166,12 @@ def build_sqlite_pack(validated: dict, out_db_path: Path) -> None:
             verification_status TEXT NOT NULL
         );
 
-        CREATE VIRTUAL TABLE countries_fts USING fts5(
-            iso2 UNINDEXED,
+        CREATE VIRTUAL TABLE countries_fts USING fts4(
+            iso2,
             name_en,
             name_np,
             search_aliases,
-            content='countries',
-            content_rowid='rowid'
+            content='countries'
         );
 
         CREATE TABLE visa_pathways (
