@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+import os
 import shutil
 import struct
 import subprocess
@@ -406,6 +407,12 @@ def build_apk() -> Path:
     unsigned_apk.write_bytes(bytes(buf))
 
     print("[6/6] Signing & verifying Bidesh-v1.0.1.apk (v2+v3)...", flush=True)
+    keystore_pass = os.environ.get("BIDESH_KEYSTORE_PASS")
+    if not keystore_pass:
+        raise SystemExit(
+            "Error: BIDESH_KEYSTORE_PASS environment variable is not set. "
+            "Export it before running this build script."
+        )
     keystore = ANDROID_ROOT / "bidesh-release.keystore"
     if not keystore.exists():
         subprocess.run(
@@ -414,7 +421,7 @@ def build_apk() -> Path:
                 "-keystore", str(keystore),
                 "-alias", "bidesh",
                 "-keyalg", "RSA", "-keysize", "2048", "-validity", "10000",
-                "-storepass", "bidesh2026", "-keypass", "bidesh2026",
+                "-storepass", keystore_pass, "-keypass", keystore_pass,
                 "-dname", "CN=Bidesh Nepal, OU=Mobile, O=Bidesh, L=Kathmandu, C=NP",
             ],
             check=True,
@@ -433,7 +440,7 @@ def build_apk() -> Path:
         [
             "java", "-cp", f"{signer_dir}:{TOOLCHAIN / 'apksig.jar'}",
             "ApkSignAndVerify",
-            str(unsigned_apk), str(signed_apk), str(keystore), "bidesh2026", "bidesh",
+            str(unsigned_apk), str(signed_apk), str(keystore), keystore_pass, "bidesh",
         ],
         check=True,
         capture_output=True,
